@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.logo{
+    height: 16px;
+    width: 16px;
+}
+
+.card{
+    display: flex;
+    flex-direction: row;
+}
+.card-img{
+    height: 100px;
+    width: 100px;
+}
+a{
+    text-decoration: none;
+    
+}
+
+
+@media (max-width: 767px) {
+
+  .blog {
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 16px;
+  }
+
+  
+  .blog-header h1 {
+    
+    margin-bottom: 8px;
+    text-align: center;
+  }
+
+  .blog-header p {
+    
+    color: gray;
+    text-align: center;
+    margin-bottom: 16px;
+  }
+
+  .blog-header form {
+    margin-bottom: 24px;
+  }
+
+  .blog-header input {
+    width: 100%;
+    padding: 10px 14px;
+    border-radius: 999px;
+    border: 1px solid gainsboro;
+  }
+
+ 
+  .card-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .card {
+    display: flex;
+    border: 1px solid gainsboro;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+  .card > div:first-child {
+    width: 110px;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .card > div:last-child {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .card > div:last-child > div:first-child {
+  
+    color: gray;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  
+
+  .card a {
+    color: blue;
+    
+  }
+}
